@@ -1,4 +1,4 @@
-# BrandName for Chrome
+# Umal.ai for Chrome
 
 **[⬇ Download the latest version](https://github.com/yaj3es-netizen/brandname-releases/releases/latest)**
 
