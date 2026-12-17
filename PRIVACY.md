@@ -54,3 +54,68 @@ https://github.com/yaj3es-netizen/brandname-releases/issues
 **لا نبيع بياناتك** ولا نستخدمها للإعلانات ولا نشاركها مع وسطاء البيانات.
 
 **التواصل وحذف البيانات:** https://github.com/yaj3es-netizen/brandname-releases/issues
+
+
+# Privacy policy additions: Google user data
+
+Add this section to `PRIVACY.md` in the public repo `yaj3es-netizen/brandname-releases` (the URL on the OAuth consent
+screen and the store listing) **before** submitting for Google verification and Chrome Web Store review.
+
+---
+
+## English
+
+### Google user data
+
+Umal.ai can connect to your Google account, only when you click **Connect Google** and approve. Each feature asks
+Google only for what it needs, the first time you use it:
+
+| Feature | Google permission | What we do with it |
+|---|---|---|
+| Google Contacts sync | `contacts` | Read your contacts' names and phone numbers to match your customer lists, and add new contacts you choose to save. |
+| Appointment booking | `calendar.freebusy`, `calendar.events` | Read only the busy / free times of the calendars you chose, to offer free slots; create the appointment a customer booked on that calendar. |
+| Pick a calendar (optional) | `calendar.calendarlist.readonly` | List your calendars' names so you can pick which one each staff member books into. |
+| Google Sheets export | `drive.file` | Create a new spreadsheet in your Drive with the report you export. The app can only see files it created. |
+
+**Local storage only.** Google data and the sign-in token are kept only in your browser on your computer
+(`chrome.storage.local`). They are sent only to Google's own APIs. They are never sent to our servers, never shared with
+or sold to anyone, and never used for advertising or to train AI models.
+
+**Limited Use.** Umal.ai's use and transfer to any other app of information received from Google APIs will adhere to the
+[Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the
+Limited Use requirements. No human reads your Google data, unless you ask us to for support and give your explicit
+consent, or the law requires it.
+
+**Revoke at any time.** In Umal.ai open *Settings → Connect → Google → Disconnect Google*: the token is revoked with
+Google and deleted from your computer. You can also remove access at <https://myaccount.google.com/permissions>.
+Uninstalling the extension deletes all of its local data, including Google data. Spreadsheets and calendar events the
+app created stay in your Google account until you delete them.
+
+---
+
+## العربية
+
+### بيانات حساب Google
+
+يمكن لتطبيق عملائي الاتصال بحسابك في Google فقط عندما تضغط **ربط Google** وتوافق. كل ميزة تطلب من Google ما تحتاجه فقط،
+وذلك عند أول استخدام لها:
+
+| الميزة | إذن Google | ماذا نفعل به |
+|---|---|---|
+| مزامنة جهات اتصال Google | `contacts` | قراءة أسماء جهات الاتصال وأرقامها لمطابقتها مع قوائم عملائك، وإضافة جهات الاتصال الجديدة التي تختار حفظها. |
+| حجز المواعيد | `calendar.freebusy` و`calendar.events` | قراءة أوقات الانشغال والفراغ فقط في التقاويم التي اخترتها لعرض المواعيد المتاحة، وإنشاء الموعد الذي حجزه العميل في ذلك التقويم. |
+| اختيار التقويم (اختياري) | `calendar.calendarlist.readonly` | عرض أسماء تقاويمك لتختار التقويم الذي يُحجز فيه لكل عضو في الفريق. |
+| التصدير إلى جداول Google | `drive.file` | إنشاء جدول جديد في Drive الخاص بك يحتوي التقرير الذي تصدّره. لا يرى التطبيق إلا الملفات التي أنشأها. |
+
+**التخزين على جهازك فقط.** تُحفظ بيانات Google ورمز الدخول في متصفحك على جهازك فقط (`chrome.storage.local`)، ولا تُرسل إلا
+إلى واجهات Google نفسها. لا تُرسل إلى خوادمنا أبدًا، ولا نشاركها مع أحد ولا نبيعها، ولا نستخدمها للإعلانات أو لتدريب نماذج
+الذكاء الاصطناعي.
+
+**الاستخدام المحدود.** يلتزم عملائي في استخدام المعلومات التي يتلقاها من واجهات Google ونقلها إلى أي تطبيق آخر
+بـ[سياسة بيانات المستخدمين لخدمات واجهات Google](https://developers.google.com/terms/api-services-user-data-policy)، بما في
+ذلك متطلبات الاستخدام المحدود. لا يطّلع أي شخص على بياناتك في Google إلا إذا طلبت منا ذلك للدعم ووافقت صراحةً، أو إذا
+اقتضى القانون ذلك.
+
+**إلغاء الإذن في أي وقت.** افتح في عملائي *الإعدادات ← الربط ← Google ← فصل Google*، فيُلغى الرمز لدى Google ويُحذف من
+جهازك. ويمكنك أيضًا إزالة الوصول من <https://myaccount.google.com/permissions>. حذف الإضافة يحذف كل بياناتها المحلية بما فيها
+بيانات Google. أما الجداول ومواعيد التقويم التي أنشأها التطبيق فتبقى في حسابك حتى تحذفها.
