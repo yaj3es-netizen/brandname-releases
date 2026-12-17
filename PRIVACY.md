@@ -56,12 +56,7 @@ https://github.com/yaj3es-netizen/brandname-releases/issues
 **التواصل وحذف البيانات:** https://github.com/yaj3es-netizen/brandname-releases/issues
 
 
-# Privacy policy additions: Google user data
-
-Add this section to `PRIVACY.md` in the public repo `yaj3es-netizen/brandname-releases` (the URL on the OAuth consent
-screen and the store listing) **before** submitting for Google verification and Chrome Web Store review.
-
----
+# Google user data / بيانات حساب Google
 
 ## English
 
