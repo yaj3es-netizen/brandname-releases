@@ -1,8 +1,8 @@
-> **Canonical version:** https://umal.rkzly.com/en/privacy/ (Arabic: https://umal.rkzly.com/ar/privacy/). This copy mirrors it.
+> **Canonical version:** https://umalai.rkzly.com/en/privacy/ (Arabic: https://umalai.rkzly.com/ar/privacy/). This copy mirrors it.
 
 # Umal.ai (عملائي) – Privacy Policy
 
-Last updated: 18 December 2026 · applies to version 0.5.2
+Last updated: 19 December 2026 · applies to version 0.5.4
 
 Umal.ai ("عملائي", "we") is a Chrome extension that helps you send personalised messages to your own contact lists from WhatsApp Web. Umal.ai is an independent tool and is not affiliated with WhatsApp or Meta.
 
@@ -13,7 +13,7 @@ Your contact lists, message templates, campaigns, chat exports, CRM notes, setti
 The extension reads the WhatsApp Web page you have open (chats, contacts, groups and labels) only when you use a feature that needs it, such as sending a campaign, checking numbers or exporting a list. Every campaign is shown to you for review, with its message and recipients, and is sent only after you confirm it.
 
 ## Data sent to our servers
-None. Version 0.5.2 has no backend configured, so it sends no install ID, usage counts, email or any other data to us. No analytics or tracking are included.
+None. Version 0.5.4 has no backend configured, so it sends no install ID, usage counts, email or any other data to us. No analytics or tracking are included.
 
 ## Services you choose to connect (optional)
 - **AI providers** (OpenAI, Anthropic, Groq, DeepSeek, OpenRouter, a local AI server and others): only if you add your own API key. The text you ask the AI to write or rewrite is sent directly from your browser to the provider you picked, under that provider's own privacy policy. Your key stays in your browser and is never sent to us.
@@ -28,13 +28,13 @@ We do not sell or rent your data, use it for advertising, transfer it to data br
 Data stays on your computer until you delete it. You can export or delete your local data at any time in Settings. Uninstalling the extension removes all locally stored data.
 
 ## Contact
-https://github.com/yaj3es-netizen/brandname-releases/issues
+Email yaaajes@gmail.com or use the support page at https://umalai.rkzly.com/en/support/.
 
 ---
 
 # سياسة الخصوصية – عملائي (Umal.ai)
 
-آخر تحديث: 18 ديسمبر 2026 · تنطبق على الإصدار 0.5.2
+آخر تحديث: 19 ديسمبر 2026 · تنطبق على الإصدار 0.5.4
 
 عملائي إضافة لمتصفح Chrome تساعدك على إرسال رسائل مخصصة لقوائم جهات الاتصال الخاصة بك من واتساب ويب. عملائي أداة مستقلة وغير تابعة لواتساب أو Meta.
 
@@ -42,7 +42,7 @@ https://github.com/yaj3es-netizen/brandname-releases/issues
 
 **ما تقرؤه الإضافة:** تقرأ صفحة واتساب ويب المفتوحة فقط عند استخدامك لميزة تحتاج ذلك. كل حملة تُعرض عليك برسالتها ومستلميها، ولا تُرسل إلا بعد تأكيدك.
 
-**ما يُرسل إلى خوادمنا:** لا شيء. الإصدار 0.5.2 لا يتصل بأي خادم لنا، فلا يرسل معرّف تثبيت ولا إحصاءات استخدام ولا بريدًا إلكترونيًا ولا أي بيانات أخرى. لا توجد أدوات تحليل أو تتبع.
+**ما يُرسل إلى خوادمنا:** لا شيء. الإصدار 0.5.4 لا يتصل بأي خادم لنا، فلا يرسل معرّف تثبيت ولا إحصاءات استخدام ولا بريدًا إلكترونيًا ولا أي بيانات أخرى. لا توجد أدوات تحليل أو تتبع.
 
 **خدمات تختار ربطها (اختياري):** مزود الذكاء الاصطناعي الذي تختاره بمفتاحك الخاص، ويُرسل النص مباشرة من متصفحك إلى ذلك المزود وفق سياسته، ويبقى مفتاحك في متصفحك. والـ Webhooks التي تحددها أنت. يطلب Chrome موافقتك قبل وصول الإضافة إلى أي عنوان من هذا النوع. ميزات Google غير مفعّلة في هذا الإصدار، وينطبق قسم "بيانات حساب Google" أدناه عند تفعيلها.
 
@@ -50,7 +50,7 @@ https://github.com/yaj3es-netizen/brandname-releases/issues
 
 **الحذف:** تبقى البيانات على جهازك حتى تحذفها من الإعدادات، وحذف الإضافة يحذف كل بياناتها المحلية.
 
-**التواصل:** https://github.com/yaj3es-netizen/brandname-releases/issues
+**التواصل:** راسلنا على yaaajes@gmail.com أو استخدم صفحة الدعم https://umalai.rkzly.com/ar/support/
 
 
 # Google user data / بيانات حساب Google
@@ -59,7 +59,7 @@ https://github.com/yaj3es-netizen/brandname-releases/issues
 
 ### Google user data
 
-**Not active in version 0.5.2.** The Google features below are not enabled in the current version: the extension does not request any Google permission and does not connect to Google. This section applies only when these features are enabled in a future version.
+**Not active in version 0.5.4.** The Google features below are not enabled in the current version: the extension does not request any Google permission and does not connect to Google. This section applies only when these features are enabled in a future version.
 
 Umal.ai can connect to your Google account, only when you click **Connect Google** and approve. Each feature asks
 Google only for what it needs, the first time you use it:
@@ -91,7 +91,7 @@ app created stay in your Google account until you delete them.
 
 ### بيانات حساب Google
 
-**غير مفعّلة في الإصدار 0.5.2.** ميزات Google التالية غير مفعّلة في الإصدار الحالي: لا تطلب الإضافة أي إذن من Google ولا تتصل بها. ينطبق هذا القسم فقط عند تفعيل هذه الميزات في إصدار لاحق.
+**غير مفعّلة في الإصدار 0.5.4.** ميزات Google التالية غير مفعّلة في الإصدار الحالي: لا تطلب الإضافة أي إذن من Google ولا تتصل بها. ينطبق هذا القسم فقط عند تفعيل هذه الميزات في إصدار لاحق.
 
 يمكن لتطبيق عملائي الاتصال بحسابك في Google فقط عندما تضغط **ربط Google** وتوافق. كل ميزة تطلب من Google ما تحتاجه فقط،
 وذلك عند أول استخدام لها:

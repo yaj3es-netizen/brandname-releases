@@ -1,23 +1,10 @@
-# Umal.ai for Chrome
+# Umal.ai (عملائي) for Chrome
 
-**[⬇ Download the latest version](https://github.com/yaj3es-netizen/brandname-releases/releases/latest)**
+Umal.ai helps you send personalised messages to your own customer lists from WhatsApp Web.
 
-## Install
-
-**Windows, with automatic updates (recommended)**
-1. Download `brandname-updater-<version>.zip` and unzip it.
-2. Double-click `install.bat` (no admin needed).
-3. In Chrome, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked**, and paste the folder path it copied.
-
-New versions install by themselves after that.
-
-**Manual (any system)**
-1. Download `brandname-extension-<version>.zip` and unzip it into a folder.
-2. In Chrome, open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and pick that folder.
+- Website, download and install steps: https://umalai.rkzly.com/en/download/ (Arabic: https://umalai.rkzly.com/ar/download/)
+- Support: https://umalai.rkzly.com/en/support/ or email yaaajes@gmail.com
+- Privacy policy: https://umalai.rkzly.com/en/privacy/ (a copy is in [PRIVACY.md](PRIVACY.md))
 
 ## Verify your download
-Each release includes a `SHA256SUMS-<version>.txt` file. Compare it with the output of `certutil -hashfile <file> SHA256` on Windows or `shasum -a 256 <file>` on macOS and Linux.
-
-## What's new
-See the [release notes](https://github.com/yaj3es-netizen/brandname-releases/releases).
+The download page lists the SHA-256 of the current zip. Compare it with the output of `certutil -hashfile umal-ai.zip SHA256` on Windows or `shasum -a 256 umal-ai.zip` on macOS and Linux.
