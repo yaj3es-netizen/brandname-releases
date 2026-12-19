@@ -1,3 +1,5 @@
+> **Canonical version:** https://umal.rkzly.com/en/privacy/ (Arabic: https://umal.rkzly.com/ar/privacy/). This copy mirrors it.
+
 # Umal.ai (عملائي) – Privacy Policy
 
 Last updated: 18 December 2026 · applies to version 0.5.2
