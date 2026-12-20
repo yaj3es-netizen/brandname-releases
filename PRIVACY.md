@@ -27,7 +27,7 @@ The extension is granted access to one site at install: WhatsApp Web. It reads n
 We do not sell or rent your data, use it for advertising, transfer it to data brokers, or use it to determine credit-worthiness. No human at Umal.ai reads your data.
 
 ## Retention and deletion
-Data stays on your computer until you delete it. You can export or delete your local data at any time in Settings. Uninstalling the extension removes all locally stored data.
+Data stays on your computer until you delete it. You can export your data, delete single items, or erase everything at once with Settings → Data & help → Delete all data. Uninstalling the extension removes all locally stored data.
 
 ## Contact
 Email yaaajes@gmail.com or use the support page at https://umalai.rkzly.com/en/support/.
@@ -50,7 +50,7 @@ Email yaaajes@gmail.com or use the support page at https://umalai.rkzly.com/en/s
 
 **لا نبيع بياناتك** ولا نستخدمها للإعلانات ولا نشاركها مع وسطاء البيانات، ولا يطّلع عليها أي شخص لدينا.
 
-**الحذف:** تبقى البيانات على جهازك حتى تحذفها من الإعدادات، وحذف الإضافة يحذف كل بياناتها المحلية.
+**الحذف:** تبقى البيانات على جهازك حتى تحذفها، عنصرًا عنصرًا أو كلها دفعة واحدة من الإعدادات ← البيانات والمساعدة ← حذف كل البيانات، وحذف الإضافة يحذف كل بياناتها المحلية.
 
 **التواصل:** راسلنا على yaaajes@gmail.com أو استخدم صفحة الدعم https://umalai.rkzly.com/ar/support/
 
