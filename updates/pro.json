@@ -1,0 +1,10 @@
+{
+  "version": "0.6.2",
+  "url": "https://raw.githubusercontent.com/yaj3es-netizen/brandname-releases/main/pro/umal-ai-pro-0.6.2.zip",
+  "sha256": "5381d14470687c5338d76f65c169d2358b404745e49e28e8f80fde44a6640892",
+  "size": 867938,
+  "notes_en": "One-click updates: click Update now and Umal.ai Pro installs the new version and restarts by itself (never during a send).",
+  "notes_ar": "تحديث بضغطة واحدة: اضغط «حدّث الآن» وسيثبّت عملائي Pro الإصدار الجديد ويعيد التشغيل تلقائيًا (لا يحدث أثناء الإرسال).",
+  "released": "2026-12-22T21:12:50Z",
+  "updater_url": "https://raw.githubusercontent.com/yaj3es-netizen/brandname-releases/main/updater/umal-ai-pro-updater-0.6.2.zip"
+}
